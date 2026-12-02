@@ -112,6 +112,7 @@ button {
     letter-spacing: 1.6px;
 }
 
+h1,
 h2 {
     font-size: 32px;
     line-height: 1.08;
@@ -119,11 +120,13 @@ h2 {
     font-weight: 900;
 }
 
+.hero h1,
 .hero h2 {
     font-size: 40px;
     letter-spacing: -.8px;
 }
 
+.hero h1 span,
 .hero h2 span {
     color: #fff7e8;
 }
@@ -183,6 +186,7 @@ h2 {
     font-weight: bold;
 }
 
+.section-title h1,
 .section-title h2 {
     margin: 14px 0 10px;
     font-size: 30px;
@@ -685,6 +689,7 @@ h4 {
     margin: 0 0 35px;
 }
 
+.article-page h1,
 .article-page h2 {
     font-size: 38px;
     margin: 20px 0;
